@@ -1,0 +1,10 @@
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\bin\Debug\Prakt14_Gaitov_3-5.exe.config
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\bin\Debug\Prakt14_Gaitov_3-5.exe
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\bin\Debug\Prakt14_Gaitov_3-5.pdb
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3-5.csproj.AssemblyReference.cache
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3_5.Prakt13.resources
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3_5.Properties.Resources.resources
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3-5.csproj.GenerateResource.cache
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3-5.csproj.CoreCompileInputs.cache
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3-5.exe
+C:\Users\305-1\source\repos\Prakt14_Gaitov_3-5\obj\Debug\Prakt14_Gaitov_3-5.pdb
